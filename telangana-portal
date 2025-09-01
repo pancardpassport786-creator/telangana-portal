@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Telangana Citizen Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; }
+    header { background:#006400; color:white; padding:20px; text-align:center; }
+    .container { padding:20px; max-width:1000px; margin:auto; }
+    .search-box { margin-bottom:20px; }
+    input[type="text"] { width:100%; padding:10px; font-size:16px; border:1px solid #ccc; border-radius:4px; }
+    .category { margin-top:30px; }
+    .category h2 { border-bottom:2px solid #006400; padding-bottom:5px; margin-bottom:10px; }
+    .link-list { list-style:none; padding:0; }
+    .link-list li { background:white; margin:8px 0; padding:12px; border-left:5px solid #006400; }
+    .link-list a { text-decoration:none; color:#333; font-weight:bold; }
+    .link-list a:hover { color:#006400; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Telangana Citizen Portal</h1>
+    <p>One‑stop access to all official Telangana Government websites</p>
+  </header>
+
+  <div class="container">
+    <div class="search-box">
+      <input type="text" id="searchInput" onkeyup="filterLinks()" placeholder="Search for department or service...">
+    </div>
+
+    <!-- Category: General & State Portals -->
+    <div class="category">
+      <h2>State Portals & General Services</h2>
+      <ul class="link-list">
+        <li><a href="https://www.telangana.gov.in" target="_blank">Telangana State Portal</a></li>
+        <li><a href="https://tsonline.gov.in" target="_blank">Telangana Online Portal (T‑Online)</a></li>
+        <li><a href="https://ts.meeseva.telangana.gov.in" target="_blank">MeeSeva — Citizen Services</a></li>
+        <li><a href="https://cm.telangana.gov.in" target="_blank">Chief Minister's Office</a></li>
+        <li><a href="https://www.dsa.telangana.gov.in" target="_blank">State Audit Department</a></li>
+        <li><a href="https://tender.telangana.gov.in" target="_blank">eProcurement Portal</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Welfare & Social Services -->
+    <div class="category">
+      <h2>Welfare & Social Services</h2>
+      <ul class="link-list">
+        <li><a href="https://www.aasara.telangana.gov.in" target="_blank">Asara Pensions / Social Security Pensions</a></li>
+        <li><a href="https://www.nrega.telangana.gov.in" target="_blank">MGNREGA Benefit Disbursement Portal</a></li>
+        <li><a href="https://tsobmms.cgg.gov.in" target="_blank">BC Welfare</a></li>
+        <li><a href="https://tscw.telangana.gov.in" target="_blank">State Commission for Women</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Education -->
+    <div class="category">
+      <h2>Education & Research</h2>
+      <ul class="link-list">
+        <li><a href="https://tsbie.cgg.gov.in" target="_blank">Board of Intermediate Education (TSBIE)</a></li>
+        <li><a href="https://schooledu.telangana.gov.in" target="_blank">School Education Department</a></li>
+        <li><a href="https://www.tsche.ac.in" target="_blank">Telangana State Council of Higher Education</a></li>
+        <li><a href="https://scert.telangana.gov.in" target="_blank">State Council of Educational Research & Training (SCERT)</a></li>
+        <li><a href="https://tgcost.telangana.gov.in" target="_blank">Telangana Council of Science & Technology (TGCOST)</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Transport & Infrastructure -->
+    <div class="category">
+      <h2>Transport & Infrastructure</h2>
+      <ul class="link-list">
+        <li><a href="https://transport.telangana.gov.in" target="_blank">Transport Department</a></li>
+        <li><a href="https://roadbuild.telangana.gov.in" target="_blank">Roads & Buildings Department</a></li>
+        <li><a href="https://tsgidc.telangana.gov.in" target="_blank">Telangana TRANSCO & DISCOM (Power)</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Agriculture, Fisheries, Forests -->
+    <div class="category">
+      <h2>Agriculture, Fisheries & Environment</h2>
+      <ul class="link-list">
+        <li><a href="https://eagrimarket.telangana.gov.in" target="_blank">Agriculture & Cooperative</a></li>
+        <li><a href="https://ahddf.telangana.gov.in" target="_blank">Animal Husbandry & Fisheries</a></li>
+        <li><a href="https://forests.telangana.gov.in" target="_blank">Forest Department</a></li>
+        <li><a href="https://tsredco.telangana.gov.in" target="_blank">New & Renewable Energy Development Corpn. (TSREDCO)</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Finance & Legal -->
+    <div class="category">
+      <h2>Finance, Taxation & Legal</h2>
+      <ul class="link-list">
+        <li><a href="https://finance.telangana.gov.in" target="_blank">Finance Department (Budget & Finance)</a></li>
+        <li><a href="https://registration.telangana.gov.in" target="_blank">Registration & Stamps</a></li>
+        <li><a href="https://tgct.gov.in/tgportal" target="_blank">Commercial Taxes Department</a></li>
+        <li><a href="https://tggazette.cgg.gov.in" target="_blank">Telangana Gazette</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Health & Emergency -->
+    <div class="category">
+      <h2>Health & Emergency Services</h2>
+      <ul class="link-list">
+        <li><a href="https://rajivaarogyasri.telangana.gov.in" target="_blank">Rajiv Aarogyasri Health Care Trust</a></li>
+        <li><a href="https://covid19.telangana.gov.in" target="_blank">COVID-19 Dashboard</a></li>
+      </ul>
+    </div>
+
+    <!-- Category: Other Notable Portals -->
+    <div class="category">
+      <h2>Other Portals & Services</h2>
+      <ul class="link-list">
+        <li><a href="https://rich.telangana.gov.in" target="_blank">Research & Innovation Circle of Hyderabad (RICH)</a></li>
+        <li><a href="https://photonicsvalley.telangana.gov.in" target="_blank">Photonics Valley Corporation</a></li>
+        <li><a href="https://tsbhavan.telangana.gov.in" target="_blank">Telangana Bhavan</a></li>
+        <li><a href="https://tourism.telangana.gov.in" target="_blank">Tourism Department</a></li>
+        <li><a href="https://t-hub.co" target="_blank">T‑Hub</a></li>
+        <li><a href="https://tfiber.telangana.gov.in" target="_blank">T‑FIBER</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    function filterLinks() {
+      const filter = document.getElementById('searchInput').value.toLowerCase();
+      document.querySelectorAll('.link-list li').forEach(li => {
+        li.style.display = li.textContent.toLowerCase().includes(filter) ? '' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>
+
